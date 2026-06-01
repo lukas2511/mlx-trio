@@ -1,0 +1,5 @@
+config MLX_TRIO
+        tristate "Mellanox TRIO driver"
+	depends on PLATFORM_MELLANOX
+        help
+	  This enables the TRIO driver.
